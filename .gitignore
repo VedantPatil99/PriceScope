@@ -1,0 +1,30 @@
+# Python virtual environment
+venv/
+env/
+.env
+
+# Cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Databases and large data files
+*.db
+pricing.db
+*.sqlite3
+kaggle_data/
+scraped_prices.csv
+
+# Output artifacts
+results/
+*.png
+*.csv
+
+# Frontend (Node.js)
+frontend/node_modules/
+frontend/dist/
+
+# OS specific files
+.DS_Store
+Thumbs.db

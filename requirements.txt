@@ -1,0 +1,17 @@
+requests==2.31.0
+beautifulsoup4==4.12.3
+pandas==2.2.1
+sqlalchemy==2.0.29
+selenium==4.20.0
+webdriver-manager==4.0.1
+
+scikit-learn>=1.4.0
+shap==0.43.0        
+numba==0.58.1
+llvmlite==0.41.1
+ruptures==1.1.9
+matplotlib==3.8.4
+seaborn==0.13.2
+statsmodels==0.14.1
+flask>=3.0.0
+flask-cors>=4.0.0
